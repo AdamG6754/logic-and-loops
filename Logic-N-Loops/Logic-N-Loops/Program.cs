@@ -47,21 +47,23 @@ else
         Console.WriteLine("Any other bright ideas?");
         userChoice = Console.ReadLine().ToLower();
         Console.WriteLine("\nYou chose: " + userChoice + "\n");
-    }
 
-    if (userChoice == "left" || userChoice == "Left")
-    {
+        if (userChoice == "left")
+        {
             //Go to the left
             Console.WriteLine("You take the path to the left. It leads you out of the jungle. You are safe to adventure another day!");
 
-    }
-    else if (userChoice == "right" || userChoice == "Right")
-    {
+        }
+        else if (userChoice == "right")
+        {
             //Go to the right
             Console.WriteLine("You take the path to the right. It leads you into a cave. There is a cave in and you are trapped!");
-    }
-    else
-    {
+        }
+        else
+        {
             Console.WriteLine("There's just no helping you, is there?");
+        }
+
     }
+
 }
